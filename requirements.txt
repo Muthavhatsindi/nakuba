@@ -1,0 +1,28 @@
+# Nakuba Insight Agent - Requirements
+# No paid dependencies used (per HETIC Equal Access Policy)
+
+# Core Dependencies
+langgraph>=0.2.0           # Stateful agent workflows
+pydantic>=2.5.0           # JSON validation, data structures
+httpx>=0.26.0             # HTTP client for API calls
+rich>=13.6.0              # Terminal UI with colors/formatting
+tqdm>=4.66.0              # Progress bars
+
+# Optional: Local Model Serving
+# Install Ollama separately (not a pip dependency)
+# ollama serves Llama-3.1:8B via API-compatible endpoint
+
+# Data Processing
+numpy>=1.24.0             # Numerical computations for confidence scores
+pandas>=2.1.0            # Data frames for tracking interview data
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Documentation/Type Checking
+mypy>=1.8.0
+black>=23.11.0
+isort>=5.13.0
+
+# No paid dependencies required - all open-source and free-tier compatible
